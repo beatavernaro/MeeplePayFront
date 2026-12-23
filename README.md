@@ -1,3 +1,7 @@
+<p align="center">
+  🇧🇷 <b>Português</b> &nbsp;|&nbsp; 🇺🇸 <a href="README.en.md">English</a>
+</p>
+
 # MeeplePay (front)
 
 Front da comanda digital da luderia, em Angular. O cliente informa nome e celular, navega pelo cardápio, monta o carrinho e acompanha a própria comanda. O admin usa um painel para gerenciar comandas e produtos. A API fica em [MeeplePayBack](https://github.com/beatavernaro/MeeplePayBack).
